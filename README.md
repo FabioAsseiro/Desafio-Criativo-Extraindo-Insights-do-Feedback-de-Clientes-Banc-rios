@@ -1,263 +1,156 @@
 Quero que a IA analise os comentarios para identificar qual o principal causa que o clientes estão reclamando.
 
-O resultado será usado pela area de suporte da grafica BiColor para apoiar na melhoria da empresa.
+O resultado será usado pela area de suporte do Banco BiColor para apoiar na melhoria do sistema integrado da empresa.
 
 A entrega deve conter recomendação e uma lista de insights.
 
 O resultado será considerado bom se for ultilizado para melhoria do processo.
 
-Resposta:
 
-# Análise dos Comentários da BiColor
+Resposta
 
-Analisei os **150 comentários da planilha**. A principal conclusão é que a BiColor tem um ponto forte claro no **atendimento**, mas enfrenta problemas recorrentes principalmente em **qualidade de impressão e acabamento**.
+# Análise de Comentários de Clientes — Banco
+
+Analisei os **120 comentários da planilha**, considerando somente as informações presentes nela e sem expor dados pessoais.
+
+A satisfação média registrada foi de **2,85/5**, com:
+
+* **57 comentários negativos**
+* **43 comentários positivos**
+* **20 comentários neutros**
 
 ## 1. Resumo dos principais problemas
 
-* **Qualidade de impressão** é o problema mais frequente: **43 registros**, sendo **27 negativos**.
-* Os problemas mais citados nessa categoria são:
+Os problemas mais relevantes identificados foram:
 
-  * Cores diferentes da arte/monitor;
-  * Impressão mais escura;
-  * Manchas;
-  * Baixa definição;
-  * Páginas com falhas;
-  * Impressão diferente da prévia.
-* **Acabamento** também apresenta um problema importante: os **19 registros da categoria são negativos**.
-* Entre os problemas de acabamento aparecem:
+* **Transações**, principalmente relacionadas ao **Pix**: 12 comentários negativos no tema, sendo o tema com maior número de reclamações.
+* **Usabilidade**: dificuldades de navegação, aplicativo travando e dificuldade para encontrar informações.
+* **Resolução de problemas**: clientes relatam que seus problemas não são resolvidos no primeiro contato.
+* **Tarifas e taxas**: falta de clareza sobre cobranças e taxas de empréstimos.
+* **Faturas**: dificuldade para visualizar ou entender informações da fatura do cartão.
+* **Informações sobre produtos**: principalmente dúvidas sobre rentabilidade de investimentos.
+* **Tempo de espera**: clientes relatam demora no atendimento.
+* **Acesso**: dificuldades para acessar a conta aparecem em alguns comentários.
 
-  * Desalinhamento;
-  * Marcas nas bordas/capas;
-  * Montagem com imperfeições;
-  * Acabamento irregular;
-  * Embalagem com proteção insuficiente.
-* **Prazo** aparece em 27 registros. Há reclamações sobre atrasos, embora também existam avaliações positivas sobre produção rápida.
-* **Atendimento é o principal ponto positivo**: 14 dos 16 registros são positivos e nenhum é negativo.
-* **Preço** também apresenta percepção relativamente positiva: não há registros negativos nessa categoria; há 16 positivos e 14 neutros.
-* Dos 150 registros:
+Um ponto importante é que **28 comentários negativos foram classificados como de alta urgência**, indicando que parte dos problemas possui impacto relevante na experiência do cliente.
 
-  * **66 positivos**
-  * **63 negativos**
-  * **21 neutros**
+## 2. Pontos positivos
 
-Isso mostra que a percepção geral está bastante dividida, principalmente porque os problemas de produção têm impacto forte na satisfação.
+Também existem pontos positivos importantes:
 
-## 2. Lista de insights
+* **Atendimento** teve 9 avaliações positivas, principalmente relacionadas a atendentes educados e prestativos.
+* **Usabilidade** também teve 9 avaliações positivas, mostrando que nem toda experiência digital é problemática.
+* **Qualidade** teve 8 avaliações positivas e nenhum comentário negativo.
+* Há avaliações positivas relacionadas à facilidade de uso do aplicativo e acompanhamento do cartão.
 
-### Insight 1 — Qualidade de impressão é o maior foco de atenção
+## 3. Lista de insights
 
-A categoria possui **43 registros**, a maior quantidade da planilha.
+1. **Pix é o principal ponto de atenção operacional.**
+   Foram identificados 12 comentários negativos sobre transações, principalmente Pix não concluído ou demorando para concluir.
 
-Além de ser a categoria mais frequente, possui **27 avaliações negativas contra 16 positivas**.
+2. **O problema não está somente em resolver, mas em resolver no primeiro contato.**
+   O tema "Resolução" possui 7 comentários negativos, com recorrência de clientes informando que o problema não foi solucionado inicialmente.
 
-O problema não parece ser um único defeito. Existem diferentes manifestações:
+3. **A experiência digital apresenta problemas de usabilidade.**
+   Foram relatadas dificuldades de navegação, travamentos do aplicativo e dificuldade para localizar investimentos.
 
-* Diferença de cor;
-* Cores mais escuras;
-* Manchas;
-* Baixa definição;
-* Falhas em páginas;
-* Resultado diferente da prévia.
+4. **Tarifas e taxas precisam ser mais transparentes.**
+   Clientes relatam não entender cobranças de tarifas e taxas de empréstimos.
 
-**Insight:** existe uma oportunidade de melhorar o controle de qualidade antes da entrega, principalmente em relação à fidelidade da impressão em comparação com a arte enviada.
+5. **Cartão de crédito apresenta problemas específicos de experiência.**
+   Aparecem reclamações relacionadas a contestação de compras, visualização de fatura e atualização de limite.
 
----
+6. **Informação é uma oportunidade importante.**
+   Há comentários solicitando informações mais claras, principalmente sobre rentabilidade de investimentos.
 
-### Insight 2 — Acabamento apresenta um problema consistente
+7. **O atendimento humano é um ponto forte.**
+   Os comentários positivos indicam que educação e prestatividade dos atendentes são percebidas pelos clientes.
 
-Os **19 registros de acabamento são negativos**.
+8. **Existe uma diferença entre qualidade do atendimento e resolução.**
+   O banco possui avaliações positivas relacionadas aos atendentes, mas ainda apresenta reclamações sobre problemas que não são resolvidos no primeiro contato.
 
-Isso é relevante porque não se trata de uma categoria com reclamações isoladas. Os comentários apresentam vários problemas:
+9. **Qualidade aparece como um ponto positivo.**
+   Os 8 comentários classificados como "Qualidade" foram positivos, indicando que esse aspecto não aparece como uma fonte de reclamação na planilha.
 
-* Capas desalinhadas;
-* Marcas;
-* Montagem com imperfeições;
-* Acabamento irregular;
-* Problemas de embalagem.
+## 4. Recomendações para o time
 
-**Insight:** o acabamento precisa de um processo de conferência mais estruturado antes que o produto seja enviado ao cliente.
+### 1. Priorizar problemas de transação
 
----
+Investigar os casos de **Pix não concluído ou com demora**, buscando identificar em quais etapas ocorre a falha.
 
-### Insight 3 — O atendimento funciona bem
+**Ação prática:** acompanhar a recorrência dessas ocorrências e criar um fluxo de tratamento rápido para transações que não sejam concluídas.
 
-Dos 16 registros relacionados a atendimento:
+### 2. Melhorar a resolução no primeiro contato
 
-* **14 são positivos**;
-* **2 são neutros**;
-* **0 são negativos**.
+Revisar os processos de atendimento para identificar quais problemas exigem encaminhamento para outras áreas.
 
-Os clientes destacam principalmente:
+**Ação prática:** criar procedimentos e respostas para os problemas mais recorrentes, dando ao atendente maior capacidade de solucionar a solicitação sem transferência ou novo contato.
 
-* Atenção da equipe;
-* Rapidez;
-* Ajuda na escolha de materiais;
-* Conferência dos detalhes;
-* Auxílio no ajuste da arte.
+### 3. Simplificar a experiência do aplicativo
 
-**Insight:** o atendimento pode ser utilizado como referência interna para outras etapas do processo.
+Revisar os pontos relacionados a:
 
----
+* Navegação
+* Travamentos
+* Acesso à conta
+* Localização de investimentos
+* Visualização de informações
 
-### Insight 4 — Prazo é inconsistente
+**Ação prática:** mapear as jornadas que aparecem nos comentários e priorizar aquelas associadas às avaliações mais baixas.
 
-Há avaliações positivas relacionadas à rapidez, como agendas e garrafas produzidas rapidamente.
+### 4. Tornar tarifas e taxas mais claras
 
-Por outro lado, existem reclamações sobre:
+Revisar como tarifas de conta e taxas de empréstimos são apresentadas ao cliente.
 
-* Pedido pronto depois do prazo;
-* Material não pronto na data combinada;
-* Produção demorando mais que o esperado.
+**Ação prática:** utilizar descrições mais claras e informações objetivas sobre o motivo e o valor das cobranças.
 
-**Insight:** o problema não parece ser simplesmente "produção lenta", mas sim **inconsistência no cumprimento do prazo combinado**.
+### 5. Melhorar a experiência com cartão
 
----
+Dar atenção aos problemas de:
 
-### Insight 5 — Preço não aparece como problema crítico
+* Contestação de compras
+* Visualização da fatura
+* Atualização de limite
 
-Não existem comentários negativos classificados como preço.
+Esses pontos aparecem repetidamente nos comentários negativos.
 
-Há **16 positivos e 14 neutros**.
+### 6. Melhorar a comunicação sobre investimentos
 
-Os comentários positivos destacam que o preço foi justo ou competitivo.
+As reclamações mostram que alguns clientes têm dificuldade para compreender informações de rentabilidade.
 
-**Insight:** com base exclusivamente nessa planilha, não há evidência para colocar redução de preço entre as prioridades.
+**Ação prática:** apresentar as informações de maneira mais simples e objetiva, facilitando a compreensão do cliente.
+
+## 5. Três prioridades de melhoria
+
+### 🔴 1. Estabilidade e conclusão das transações
+
+**Motivo:** "Transação" é o tema com maior quantidade de avaliações negativas e o Pix concentra reclamações recorrentes.
+
+**Objetivo:** reduzir falhas e demora nas transações.
 
 ---
 
-### Insight 6 — Alguns problemas se repetem em produtos específicos
+### 🟠 2. Resolução no primeiro contato
 
-Existem padrões claros nos comentários:
+**Motivo:** existem 7 comentários negativos relacionados à resolução, incluindo relatos de problemas que não foram solucionados inicialmente.
 
-* **Agenda:** falhas de impressão e marcas na capa.
-* **Caderno personalizado:** imperfeições na montagem e diferença de cor da capa.
-* **Garrafa personalizada:** problemas de embalagem e diferença de cor na personalização.
-* **Encadernação:** capas desalinhadas.
-* **Tag:** cores muito escuras e furos desalinhados.
-* **Etiqueta:** diferença de cor em relação ao arquivo.
-* **Impressão colorida:** manchas e diferença de cores.
-* **Impressão preto e branco:** baixa definição.
-* **Panfleto:** cores mais escuras que a arte.
-* **Adesivo:** impressão diferente da prévia e corte desalinhado.
+**Objetivo:** aumentar a capacidade do atendimento de resolver problemas sem exigir novos contatos do cliente.
 
-Isso sugere que algumas falhas podem estar relacionadas aos próprios processos de produção/conferência de cada tipo de produto.
+---
 
-## 3. Recomendações para o time
+### 🟡 3. Simplificação da experiência digital e clareza das informações
 
-### 1. Criar uma conferência de qualidade antes da entrega
+**Motivo:** aparecem reclamações sobre usabilidade, acesso, informações de investimentos, tarifas, taxas e faturas.
 
-Principalmente para:
-
-* Cores;
-* Manchas;
-* Definição;
-* Alinhamento;
-* Acabamento;
-* Montagem;
-* Cortes.
-
-A conferência deve acontecer **antes do produto chegar ao cliente**, reduzindo a possibilidade de entregar materiais que já apresentam problemas identificáveis.
-
-### 2. Criar um padrão de comparação com a arte aprovada
-
-Como existem diversos relatos de diferenças entre o resultado e a arte/monitor/prévia, vale estabelecer uma etapa de conferência específica para verificar:
-
-**Arte aprovada → Produção → Produto final**
-
-Isso é especialmente importante para cores.
-
-### 3. Criar checklists por tipo de produto
-
-Em vez de utilizar apenas uma conferência genérica, criar verificações específicas.
-
-#### Etiqueta
-
-* Conferir cor;
-* Conferir corte;
-* Conferir quantidade.
-
-#### Encadernação
-
-* Conferir alinhamento da capa;
-* Conferir montagem;
-* Conferir acabamento.
-
-#### Garrafa personalizada
-
-* Conferir personalização;
-* Conferir cor;
-* Conferir embalagem/proteção.
-
-Isso torna o controle mais objetivo.
-
-### 4. Acompanhar os pedidos com risco de atraso
-
-Como existem reclamações tanto de rapidez quanto de atraso, o time pode acompanhar principalmente pedidos próximos do prazo combinado.
-
-Quando houver risco de atraso, o cliente deve ser informado **antes que o prazo seja ultrapassado**.
-
-### 5. Aproveitar o atendimento como referência
-
-Os comentários mostram que os clientes valorizam quando a equipe:
-
-* Confirma detalhes;
-* Ajuda a ajustar a arte;
-* Orienta sobre materiais;
-* Responde rapidamente;
-* Demonstra atenção.
-
-Essas práticas poderiam ser transformadas em um **padrão de atendimento** para toda a equipe.
-
-### 6. Monitorar os problemas por produto
-
-Não basta acompanhar apenas a satisfação geral. Recomendo acompanhar mensalmente:
-
-**Produto → Problema → Quantidade de ocorrências → Urgência**
-
-Isso permitiria identificar rapidamente quais produtos estão concentrando mais problemas.
-
-## 4. 3 prioridades de melhoria
-
-### 🥇 1. Controle de qualidade da impressão
-
-É a prioridade mais evidente porque **Qualidade de impressão é a categoria com mais registros e possui 27 avaliações negativas**.
-
-**Foco:**
-
-* Cores;
-* Manchas;
-* Definição;
-* Falhas;
-* Comparação com a arte/prévia.
-
-### 🥈 2. Controle de acabamento
-
-A categoria possui **19 registros e todos são negativos**.
-
-**Foco:**
-
-* Alinhamento;
-* Montagem;
-* Marcas;
-* Uniformidade;
-* Proteção da embalagem.
-
-### 🥉 3. Cumprimento dos prazos
-
-Os comentários mostram que alguns pedidos são produzidos rapidamente, mas outros ultrapassam o prazo combinado.
-
-**Foco:**
-
-* Acompanhamento dos pedidos;
-* Identificação antecipada de atrasos;
-* Comunicação com o cliente;
-* Controle do prazo prometido versus prazo realizado.
+**Objetivo:** tornar o aplicativo e as informações financeiras mais fáceis de entender e utilizar.
 
 ## Conclusão
 
-Em resumo, a planilha indica que a BiColor já possui uma base forte no **atendimento e percepção de preço**, mas a maior oportunidade está em tornar a **produção mais consistente**, principalmente na qualidade de impressão, acabamento e cumprimento dos prazos.
+A planilha indica que o banco possui **bons pontos no atendimento humano e na qualidade percebida**, mas os principais impactos negativos estão concentrados em **transações, resolução de problemas e experiência digital**.
 
-Essas três áreas devem ser atacadas **antes de qualquer iniciativa de redução de preço ou mudança no atendimento**.
+Se o time precisar escolher apenas três frentes para começar, a ordem indicada pelos próprios comentários seria:
+
+**1. Pix/transações → 2. Resolução no primeiro contato → 3. Usabilidade e clareza das informações.**
 
 
 

@@ -1,0 +1,121 @@
+﻿id_feedback;data;canal;produto;tema;sentimento;urgencia;nota_satisfacao;comentario
+1;2026-03-13;Agência;Atendimento;Tempo de espera;negativo;Média;1;Tempo de espera foi muito alto. Preciso que esse problema seja resolvido.
+2;2026-06-02;Chat;Atendimento;Tempo de espera;negativo;Média;2;Tempo de espera foi muito alto. Isso prejudicou minha experiência.
+3;2026-06-05;Chat;Pix;Transação;negativo;Média;1;Pix não foi concluído. Foi frustrante tentar realizar a operação.
+4;2026-03-14;Internet Banking;Cartão de crédito;Usabilidade;positivo;Baixa;4;Aplicativo facilita o acompanhamento do cartão. Fiquei satisfeito com o serviço.
+5;2026-02-10;Telefone;Atendimento;Qualidade;positivo;Baixa;4;Atendente foi educado e prestativo. Foi fácil concluir o que precisava.
+6;2026-04-03;Aplicativo;Pix;Transação;negativo;Alta;2;Pix demorando para concluir. Isso prejudicou minha experiência.
+7;2026-04-08;Chat;Atendimento;Qualidade;positivo;Baixa;4;Atendente foi educado e prestativo. Foi fácil concluir o que precisava.
+8;2026-02-20;Chat;Investimentos;Usabilidade;neutro;Baixa;3;Gostaria de uma visão mais simples da carteira. Seria bom ter mais informações.
+9;2026-08-08;Chat;Atendimento;Resolução;negativo;Média;1;Problema não foi resolvido no primeiro contato. Foi frustrante tentar realizar a operação.
+10;2026-02-12;Telefone;Aplicativo;Usabilidade;positivo;Baixa;5;Aplicativo fácil de usar. Foi fácil concluir o que precisava.
+11;2026-06-06;Aplicativo;Cartão de crédito;Atendimento;negativo;Média;1;Problema com contestação da compra. Preciso que esse problema seja resolvido.
+12;2026-06-14;Telefone;Conta corrente;Informação;neutro;Baixa;3;Gostaria de mais detalhes sobre as tarifas. Gostaria de uma explicação melhor.
+13;2026-07-27;Aplicativo;Investimentos;Usabilidade;negativo;Alta;2;Dificuldade para encontrar meus investimentos. A situação aconteceu mais de uma vez.
+14;2026-03-23;Chat;Pix;Transação;negativo;Alta;1;Pix não foi concluído. Foi frustrante tentar realizar a operação.
+15;2026-02-06;Telefone;Atendimento;Qualidade;positivo;Baixa;4;Atendente foi educado e prestativo. Foi fácil concluir o que precisava.
+16;2026-04-14;Agência;Atendimento;Informação;neutro;Média;3;Recebi informações diferentes em canais diferentes. Acredito que poderia ser mais claro.
+17;2026-01-25;Agência;Cartão de crédito;Cobrança;negativo;Média;1;Não entendi uma cobrança na fatura. Preciso que esse problema seja resolvido.
+18;2026-01-18;Agência;Atendimento;Resolução;negativo;Alta;2;Problema não foi resolvido no primeiro contato. Foi frustrante tentar realizar a operação.
+19;2026-08-10;Internet Banking;Empréstimo;Informação;neutro;Baixa;3;Quero mais informações sobre as condições. Seria bom ter mais informações.
+20;2026-03-30;Agência;Atendimento;Informação;neutro;Baixa;3;Recebi informações diferentes em canais diferentes. Gostaria de uma explicação melhor.
+21;2026-01-02;Agência;Conta corrente;Tarifas;negativo;Média;2;Não entendi a cobrança de tarifa. Isso prejudicou minha experiência.
+22;2026-02-21;Chat;Investimentos;Desempenho;positivo;Baixa;4;Consulta dos investimentos foi rápida. Foi fácil concluir o que precisava.
+23;2026-01-02;Chat;Investimentos;Informação;negativo;Alta;2;Informações sobre rentabilidade poderiam ser mais claras. Isso prejudicou minha experiência.
+24;2026-01-16;Aplicativo;Pix;Transação;positivo;Baixa;4;Pix realizado rapidamente. A experiência foi muito boa.
+25;2026-07-17;Chat;Pix;Usabilidade;positivo;Baixa;4;Tela de Pix é simples de usar. Fiquei satisfeito com o serviço.
+26;2026-03-10;Chat;Atendimento;Qualidade;positivo;Baixa;5;Atendente foi educado e prestativo. Fiquei satisfeito com o serviço.
+27;2026-04-14;Telefone;Empréstimo;Taxas;negativo;Alta;2;Taxa do empréstimo não ficou clara. Foi frustrante tentar realizar a operação.
+28;2026-03-29;Aplicativo;Pix;Transação;negativo;Média;1;Pix não foi concluído. Preciso que esse problema seja resolvido.
+29;2026-01-19;Aplicativo;Pix;Transação;negativo;Alta;1;Pix demorando para concluir. Isso prejudicou minha experiência.
+30;2026-06-22;Telefone;Empréstimo;Taxas;negativo;Média;2;Taxa do empréstimo não ficou clara. Preciso que esse problema seja resolvido.
+31;2026-03-05;Telefone;Atendimento;Informação;neutro;Média;3;Recebi informações diferentes em canais diferentes. Ainda tenho dúvidas sobre o processo.
+32;2026-06-19;Aplicativo;Cartão de crédito;Fatura;negativo;Alta;2;Dificuldade para visualizar a fatura. Foi frustrante tentar realizar a operação.
+33;2026-06-23;Aplicativo;Conta corrente;Informação;neutro;Baixa;3;Gostaria de mais detalhes sobre as tarifas. Seria bom ter mais informações.
+34;2026-03-06;Aplicativo;Conta corrente;Serviço;positivo;Baixa;4;Conta atende bem às minhas necessidades. Fiquei satisfeito com o serviço.
+35;2026-04-20;Chat;Empréstimo;Contratação;positivo;Baixa;4;Contratação foi rápida. Foi fácil concluir o que precisava.
+36;2026-04-25;Aplicativo;Conta corrente;Tarifas;negativo;Média;1;Não entendi a cobrança de tarifa. Isso prejudicou minha experiência.
+37;2026-05-06;Internet Banking;Pix;Transação;negativo;Média;2;Pix não foi concluído. Foi frustrante tentar realizar a operação.
+38;2026-04-11;Aplicativo;Pix;Transação;negativo;Alta;2;Pix não foi concluído. A situação aconteceu mais de uma vez.
+39;2026-02-10;Agência;Conta corrente;Atendimento;positivo;Baixa;4;Atendimento ajudou a resolver meu problema. Foi fácil concluir o que precisava.
+40;2026-07-09;Internet Banking;Cartão de crédito;Fatura;negativo;Alta;1;Dificuldade para visualizar a fatura. Isso prejudicou minha experiência.
+41;2026-08-08;Chat;Pix;Segurança;neutro;Baixa;3;Solicitação de confirmação antes do Pix. Seria bom ter mais informações.
+42;2026-01-19;Chat;Empréstimo;Contratação;negativo;Média;1;Processo de contratação demorou. Foi frustrante tentar realizar a operação.
+43;2026-06-03;Chat;Pix;Segurança;neutro;Baixa;3;Solicitação de confirmação antes do Pix. Seria bom ter mais informações.
+44;2026-05-15;Internet Banking;Conta corrente;Atendimento;positivo;Baixa;5;Atendimento ajudou a resolver meu problema. Foi fácil concluir o que precisava.
+45;2026-03-10;Chat;Cartão de crédito;Atendimento;negativo;Média;2;Problema com contestação da compra. A situação aconteceu mais de uma vez.
+46;2026-01-04;Aplicativo;Conta corrente;Serviço;positivo;Baixa;5;Conta atende bem às minhas necessidades. A experiência foi muito boa.
+47;2026-03-10;Chat;Pix;Segurança;neutro;Baixa;3;Solicitação de confirmação antes do Pix. Gostaria de uma explicação melhor.
+48;2026-02-11;Internet Banking;Pix;Transação;negativo;Alta;2;Pix não foi concluído. Isso prejudicou minha experiência.
+49;2026-01-28;Agência;Atendimento;Informação;neutro;Baixa;3;Recebi informações diferentes em canais diferentes. Gostaria de uma explicação melhor.
+50;2026-03-12;Aplicativo;Pix;Transação;negativo;Média;2;Pix demorando para concluir. A situação aconteceu mais de uma vez.
+51;2026-05-07;Internet Banking;Cartão de crédito;Atendimento;negativo;Média;2;Problema com contestação da compra. Isso prejudicou minha experiência.
+52;2026-01-02;Chat;Atendimento;Qualidade;positivo;Baixa;5;Atendente foi educado e prestativo. Fiquei satisfeito com o serviço.
+53;2026-04-25;Agência;Atendimento;Resolução;positivo;Baixa;5;Problema foi resolvido rapidamente. A experiência foi muito boa.
+54;2026-01-11;Chat;Pix;Transação;negativo;Média;2;Pix demorando para concluir. Foi frustrante tentar realizar a operação.
+55;2026-04-05;Telefone;Cartão de crédito;Fatura;negativo;Alta;1;Dificuldade para visualizar a fatura. Preciso que esse problema seja resolvido.
+56;2026-07-20;Telefone;Atendimento;Resolução;negativo;Média;2;Problema não foi resolvido no primeiro contato. Preciso que esse problema seja resolvido.
+57;2026-01-08;Internet Banking;Investimentos;Informação;negativo;Alta;1;Informações sobre rentabilidade poderiam ser mais claras. Foi frustrante tentar realizar a operação.
+58;2026-07-22;Aplicativo;Investimentos;Informação;negativo;Alta;1;Informações sobre rentabilidade poderiam ser mais claras. Isso prejudicou minha experiência.
+59;2026-07-30;Aplicativo;Investimentos;Informação;positivo;Baixa;5;Relatórios ajudam a acompanhar os investimentos. Foi fácil concluir o que precisava.
+60;2026-01-08;Chat;Aplicativo;Usabilidade;negativo;Alta;1;Navegação poderia ser mais simples. A situação aconteceu mais de uma vez.
+61;2026-04-01;Telefone;Aplicativo;Usabilidade;negativo;Alta;2;Aplicativo trava ao abrir. Isso prejudicou minha experiência.
+62;2026-03-10;Chat;Pix;Transação;positivo;Baixa;4;Pix realizado rapidamente. A experiência foi muito boa.
+63;2026-07-07;Telefone;Empréstimo;Contratação;positivo;Baixa;5;Contratação foi rápida. O processo foi bem rápido.
+64;2026-04-10;Aplicativo;Empréstimo;Atendimento;positivo;Baixa;4;Consultor explicou as condições. Foi fácil concluir o que precisava.
+65;2026-07-27;Chat;Pix;Usabilidade;positivo;Baixa;4;Tela de Pix é simples de usar. Foi fácil concluir o que precisava.
+66;2026-06-10;Telefone;Conta corrente;Acesso;negativo;Média;2;Dificuldade para acessar a conta. A situação aconteceu mais de uma vez.
+67;2026-03-26;Agência;Empréstimo;Informação;neutro;Média;3;Quero mais informações sobre as condições. Gostaria de uma explicação melhor.
+68;2026-04-19;Chat;Empréstimo;Taxas;negativo;Média;2;Taxa do empréstimo não ficou clara. A situação aconteceu mais de uma vez.
+69;2026-03-20;Aplicativo;Conta corrente;Atendimento;positivo;Baixa;5;Atendimento ajudou a resolver meu problema. Fiquei satisfeito com o serviço.
+70;2026-06-18;Internet Banking;Conta corrente;Atendimento;positivo;Baixa;5;Atendimento ajudou a resolver meu problema. O processo foi bem rápido.
+71;2026-05-12;Chat;Conta corrente;Informação;neutro;Média;3;Gostaria de mais detalhes sobre as tarifas. Acredito que poderia ser mais claro.
+72;2026-06-20;Agência;Atendimento;Tempo de espera;negativo;Média;2;Tempo de espera foi muito alto. Preciso que esse problema seja resolvido.
+73;2026-02-08;Chat;Atendimento;Resolução;positivo;Baixa;4;Problema foi resolvido rapidamente. A experiência foi muito boa.
+74;2026-08-07;Internet Banking;Cartão de crédito;Usabilidade;positivo;Baixa;4;Aplicativo facilita o acompanhamento do cartão. O processo foi bem rápido.
+75;2026-07-04;Chat;Conta corrente;Atendimento;positivo;Baixa;5;Atendimento ajudou a resolver meu problema. O processo foi bem rápido.
+76;2026-06-18;Chat;Conta corrente;Tarifas;negativo;Média;1;Não entendi a cobrança de tarifa. Foi frustrante tentar realizar a operação.
+77;2026-04-30;Internet Banking;Cartão de crédito;Limite;negativo;Média;1;Limite demorou para ser atualizado. Isso prejudicou minha experiência.
+78;2026-06-21;Agência;Conta corrente;Tarifas;negativo;Alta;2;Não entendi a cobrança de tarifa. Foi frustrante tentar realizar a operação.
+79;2026-07-11;Aplicativo;Investimentos;Usabilidade;neutro;Média;3;Gostaria de uma visão mais simples da carteira. Ainda tenho dúvidas sobre o processo.
+80;2026-07-17;Telefone;Aplicativo;Usabilidade;negativo;Média;2;Navegação poderia ser mais simples. A situação aconteceu mais de uma vez.
+81;2026-03-03;Telefone;Conta corrente;Acesso;negativo;Alta;2;Dificuldade para acessar a conta. A situação aconteceu mais de uma vez.
+82;2026-02-09;Chat;Empréstimo;Contratação;negativo;Alta;1;Processo de contratação demorou. Preciso que esse problema seja resolvido.
+83;2026-04-16;Telefone;Atendimento;Resolução;negativo;Alta;2;Problema não foi resolvido no primeiro contato. Foi frustrante tentar realizar a operação.
+84;2026-07-18;Internet Banking;Pix;Transação;negativo;Alta;1;Pix não foi concluído. Foi frustrante tentar realizar a operação.
+85;2026-08-08;Internet Banking;Pix;Transação;positivo;Baixa;5;Pix realizado rapidamente. Fiquei satisfeito com o serviço.
+86;2026-04-23;Telefone;Conta corrente;Tarifas;negativo;Média;2;Não entendi a cobrança de tarifa. Foi frustrante tentar realizar a operação.
+87;2026-08-05;Chat;Aplicativo;Usabilidade;positivo;Baixa;5;Aplicativo fácil de usar. Fiquei satisfeito com o serviço.
+88;2026-04-12;Aplicativo;Empréstimo;Atendimento;positivo;Baixa;4;Consultor explicou as condições. A experiência foi muito boa.
+89;2026-02-17;Telefone;Atendimento;Qualidade;positivo;Baixa;4;Atendente foi educado e prestativo. Foi fácil concluir o que precisava.
+90;2026-04-28;Chat;Conta corrente;Serviço;positivo;Baixa;5;Conta atende bem às minhas necessidades. Foi fácil concluir o que precisava.
+91;2026-03-07;Internet Banking;Investimentos;Informação;positivo;Baixa;4;Relatórios ajudam a acompanhar os investimentos. O processo foi bem rápido.
+92;2026-02-28;Internet Banking;Pix;Segurança;neutro;Baixa;3;Solicitação de confirmação antes do Pix. Seria bom ter mais informações.
+93;2026-08-04;Aplicativo;Investimentos;Usabilidade;negativo;Média;1;Dificuldade para encontrar meus investimentos. Preciso que esse problema seja resolvido.
+94;2026-05-26;Aplicativo;Cartão de crédito;Usabilidade;positivo;Baixa;4;Aplicativo facilita o acompanhamento do cartão. O processo foi bem rápido.
+95;2026-06-06;Chat;Atendimento;Resolução;positivo;Baixa;4;Problema foi resolvido rapidamente. Fiquei satisfeito com o serviço.
+96;2026-01-08;Internet Banking;Aplicativo;Usabilidade;negativo;Alta;2;Aplicativo trava ao abrir. Foi frustrante tentar realizar a operação.
+97;2026-06-27;Agência;Atendimento;Resolução;negativo;Média;1;Problema não foi resolvido no primeiro contato. A situação aconteceu mais de uma vez.
+98;2026-07-21;Chat;Investimentos;Usabilidade;neutro;Baixa;3;Gostaria de uma visão mais simples da carteira. Gostaria de uma explicação melhor.
+99;2026-01-19;Telefone;Empréstimo;Contratação;positivo;Baixa;5;Contratação foi rápida. A experiência foi muito boa.
+100;2026-04-22;Aplicativo;Investimentos;Informação;positivo;Baixa;5;Relatórios ajudam a acompanhar os investimentos. O processo foi bem rápido.
+101;2026-07-08;Chat;Atendimento;Resolução;negativo;Alta;2;Problema não foi resolvido no primeiro contato. Foi frustrante tentar realizar a operação.
+102;2026-03-25;Telefone;Conta corrente;Atendimento;positivo;Baixa;4;Atendimento ajudou a resolver meu problema. A experiência foi muito boa.
+103;2026-07-13;Chat;Aplicativo;Usabilidade;positivo;Baixa;5;Aplicativo fácil de usar. O processo foi bem rápido.
+104;2026-08-07;Agência;Aplicativo;Usabilidade;negativo;Média;2;Aplicativo trava ao abrir. Foi frustrante tentar realizar a operação.
+105;2026-03-30;Telefone;Cartão de crédito;Atendimento;negativo;Alta;2;Problema com contestação da compra. Isso prejudicou minha experiência.
+106;2026-03-04;Aplicativo;Empréstimo;Taxas;negativo;Alta;2;Taxa do empréstimo não ficou clara. Preciso que esse problema seja resolvido.
+107;2026-07-23;Telefone;Atendimento;Qualidade;positivo;Baixa;4;Atendente foi educado e prestativo. A experiência foi muito boa.
+108;2026-06-28;Agência;Aplicativo;Usabilidade;negativo;Alta;1;Navegação poderia ser mais simples. A situação aconteceu mais de uma vez.
+109;2026-03-31;Internet Banking;Conta corrente;Atendimento;positivo;Baixa;5;Atendimento ajudou a resolver meu problema. Foi fácil concluir o que precisava.
+110;2026-03-21;Telefone;Aplicativo;Usabilidade;positivo;Baixa;5;Aplicativo fácil de usar. Fiquei satisfeito com o serviço.
+111;2026-07-11;Aplicativo;Pix;Transação;negativo;Média;1;Pix não foi concluído. Preciso que esse problema seja resolvido.
+112;2026-06-01;Agência;Atendimento;Qualidade;positivo;Baixa;5;Atendente foi educado e prestativo. A experiência foi muito boa.
+113;2026-04-04;Aplicativo;Investimentos;Informação;negativo;Alta;1;Informações sobre rentabilidade poderiam ser mais claras. Isso prejudicou minha experiência.
+114;2026-01-13;Telefone;Atendimento;Informação;neutro;Baixa;3;Recebi informações diferentes em canais diferentes. Gostaria de uma explicação melhor.
+115;2026-08-13;Chat;Atendimento;Resolução;negativo;Alta;1;Problema não foi resolvido no primeiro contato. Foi frustrante tentar realizar a operação.
+116;2026-02-18;Telefone;Conta corrente;Informação;neutro;Baixa;3;Gostaria de mais detalhes sobre as tarifas. Gostaria de uma explicação melhor.
+117;2026-04-14;Aplicativo;Investimentos;Informação;positivo;Baixa;5;Relatórios ajudam a acompanhar os investimentos. A experiência foi muito boa.
+118;2026-02-09;Chat;Empréstimo;Contratação;negativo;Média;2;Processo de contratação demorou. Preciso que esse problema seja resolvido.
+119;2026-06-03;Chat;Pix;Segurança;neutro;Baixa;3;Solicitação de confirmação antes do Pix. Ainda tenho dúvidas sobre o processo.
+120;2026-08-10;Telefone;Conta corrente;Informação;neutro;Média;3;Gostaria de mais detalhes sobre as tarifas. Gostaria de uma explicação melhor.
